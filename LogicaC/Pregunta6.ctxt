@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Pregunta6
+comment1.params=grid
+comment1.target=int\ numIslands(char[][])
+comment2.params=grid\ i\ j
+comment2.target=void\ dfs(char[][],\ int,\ int)
+numComments=3
